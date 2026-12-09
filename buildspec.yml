@@ -29,4 +29,6 @@ phases:
 artifacts:
   files:
     - target/*.war
+    - appspec.yml
+    - scripts/**/*.sh
   discard-paths: no
