@@ -1,0 +1,35 @@
+<settings>
+    
+    <servers>
+        <server>
+            <id>nw-devops-series-nw-devops-cicd</id>
+            <username>aws</username>
+            <password>${env.CODEARTIFACT_AUTH_TOKEN}</password>
+        </server>
+    </servers>
+
+    <profiles>
+        <profile>
+            <id>nw-devops-series-nw-devops-cicd</id>
+            <activation>
+            <activeByDefault>true</activeByDefault>
+            </activation>
+            <repositories>
+            <repository>
+                <id>nw-devops-series-nw-devops-cicd</id>
+                <url>https://nw-devops-series-975050079429.d.codeartifact.eu-north-1.amazonaws.com/maven/nw-devops-cicd/</url>
+            </repository>
+            </repositories>
+        </profile>
+    </profiles>
+
+    <mirrors>
+        <mirror>
+            <id>nw-devops-series-nw-devops-cicd</id>
+            <name>nw-devops-series-nw-devops-cicd</name>
+            <url>https://nw-devops-series-975050079429.d.codeartifact.eu-north-1.amazonaws.com/maven/nw-devops-cicd/</url>
+            <mirrorOf>*</mirrorOf>
+        </mirror>
+    </mirrors>
+
+</settings>
