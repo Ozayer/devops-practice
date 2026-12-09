@@ -1,7 +1,8 @@
 #!/bin/bash
-sudo yum install tomcat -y
-sudo yum -y install httpd
-sudo cat << EOF > /etc/httpd/conf.d/tomcat_manager.conf
+set -e
+sudo dnf install -y tomcat9
+sudo dnf install -y httpd
+sudo tee /etc/httpd/conf.d/tomcat_manager.conf > /dev/null << 'EOF'
 <VirtualHost *:80>
   ServerAdmin root@localhost
   ServerName app.nextwork.com
